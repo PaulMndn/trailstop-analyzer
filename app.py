@@ -1,6 +1,6 @@
 """Streamlit-App: Trailing-Stop-Risikoanalyse per ISIN.
 
-Start:  .\\.conda\\python.exe -m streamlit run app.py
+Start:  uv run --locked streamlit run app.py
 """
 from __future__ import annotations
 
